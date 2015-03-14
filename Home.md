@@ -1,0 +1,2 @@
+Welcome to the DIGITAL-CITIZENSHIP wiki!
+DiGital. Citizenship Is A Concept That Helps People Understand How To Live In This Digital World And Be A Good Digital Citizen Is Very Nesscecary For People To Understand About This World Not Giving Your Personal Id To Some Stranger He/
